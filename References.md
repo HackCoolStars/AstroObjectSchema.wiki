@@ -7,7 +7,7 @@
 
 # References Fields
 - id: Internal object identifier.
-- ads_bibcode: The 
-- citekey:
-- bibtex:
-- comment:
+- ads_bibcode: The unique identifier assigned by ADS.
+- citekey: Internal shortened name.
+- bibtex: Full bibtex entry from ADS.
+- comment: Annotations regarding the reference (for example, whether it is a discovery paper, an update paper, a review, etc.).
