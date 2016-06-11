@@ -1,8 +1,14 @@
 Observations
 
 # Fields
-
-Instruments 
+- id: 
+- object:
+- instrument:
+- date:
+- filename:
+- exposure_time:
+- comment:
+- reference: 
 
 # Fields
 
