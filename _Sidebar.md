@@ -1,6 +1,6 @@
 [Home](https://github.com/ivh/AstroObjectSchema/wiki)
 
-#Table Descriptions
+Table Descriptions
 [Objects](https://github.com/ivh/AstroObjectSchema/wiki/Objects)
 
 [Measurements](https://github.com/ivh/AstroObjectSchema/wiki/Measurements)
