@@ -1,6 +1,7 @@
 The primary table for all of the objects or targets, from which all of the other tables reference. 
 
 # Fields
+- id: Internal identification number, unique to this database.
 - ra: Right ascension in decimal degrees. 
 - dec: Declination in decimal degrees. See comments below. 
 - name: The target identifier, typically referencing a specific mission, survey, or catalog such as: HIP, HD, BD, TYCHO, 2MASS, Kepler, etc.
