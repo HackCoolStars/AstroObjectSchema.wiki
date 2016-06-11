@@ -6,4 +6,4 @@
 
 [Observations & Instruments](https://github.com/ivh/AstroObjectSchema/wiki/Observations-and-Instruments)
 
-[Using the XML file](https://github.com/ivh/AstroObjectSchema/wiki/Using-the-XML-file=
+[Using the XML file](https://github.com/ivh/AstroObjectSchema/wiki/Using-the-XML-file)
