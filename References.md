@@ -4,8 +4,8 @@
 - object: Name of the object (HIP, HD, etc.)
 - reference: Specific information of the reference (see below).
 
-# References 
-- id: 
-- ads_id:
+# References Fields
+- id: Internal object identifier.
+- ads_bibcode: The 
 - bibtex:
 - comment:
