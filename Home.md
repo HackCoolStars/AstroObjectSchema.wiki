@@ -1,7 +1,6 @@
 Welcome to the StellarDatabase wiki!
 
-![](https://github.com/ivh/StellarDatabase/blob/master/schema_screenshot.png)
-
+![](https://github.com/ivh/AstroObjectSchema/blob/master/schema_screenshot.png)
 ## Design Choices
 
 * All table primary keys are called _id_.
