@@ -10,7 +10,7 @@ You can then use this to automatically create the MySQL database schema with
 
 ## Exporting to SQLite3
 
-Unfortunately, the wwwsqldesigner only exports to MySQL format. To export to [SQLite3](https://www.sqlite.org) you need to take a few extra steps. Easiest is to supply the [schema.sqlite](https://github.com/ivh/StellarDatabase/blob/master/schema.sqlite) file from the repository. If you made changes however, you need to convert the `.sql` file to be loadable in sqlite. You can use [mysql2sqlite](https://github.com/dumblob/mysql2sqlite] to convert the `sql` dump file from wwwsqldesigner into a file `dump_sqlite` loadable by sqlite:
+Unfortunately, the wwwsqldesigner only exports to MySQL format. To export to [SQLite3](https://www.sqlite.org) you need to take a few extra steps. Easiest is to supply the [schema.sqlite](https://github.com/ivh/StellarDatabase/blob/master/schema.sqlite) file from the repository. If you made changes however, you need to convert the `.sql` file to be loadable in sqlite. You can use [mysql2sqlite](https://github.com/dumblob/mysql2sqlite) to convert the `sql` dump file from wwwsqldesigner into a file `dump_sqlite` loadable by sqlite:
 
     ./mysql2sqlite.sh ../StellarDatabase/schema.xml > dump.sqlite
 
