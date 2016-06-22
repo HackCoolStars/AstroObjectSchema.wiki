@@ -16,7 +16,7 @@ Unfortunately, the wwwsqldesigner only exports to MySQL format. To export to [SQ
 
 You should then be able to build the schema with 
 
-    sqlite3 test.sqlite < dump.sqlite
+    sqlite3 test.sqlite < dump_sqlite
 
 > Unfortunately you may face errors in this conversion. If you do, you should make sure that each `CREATE` statement is properly ended with a `);`. You may also need to remove spurious `);` that appears at the end of the `dump.sqlite` file.
 
